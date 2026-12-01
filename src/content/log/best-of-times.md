@@ -4,7 +4,7 @@ date: 2026-10-26
 kind: writing
 label: Essay
 summary: The same technology feels like opportunity to some people and fear to others. I think both are right, for a while.
-draft: false
+draft: true
 ---
 
 Everyone knows how *A Tale of Two Cities* opens. Fewer people know how the sentence ends. Dickens says the period was so like his own that its "noisiest authorities insisted on its being received, for good or for evil, in the superlative degree of comparison only."
